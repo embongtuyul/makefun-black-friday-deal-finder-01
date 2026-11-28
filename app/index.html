@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday, Checked — real deals, verified prices</title>
+<meta name="description" content="32 real Black Friday 2026 deals, each price-checked by an agent on 28 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">Black Friday 2026 · 27–30 November</p>
+    <h1>Black Friday, <em>Checked.</em></h1>
+    <p class="lede">Every deal here was found and price-checked by an agent the morning after Black Friday — not scraped from a press release. Each card shows the sale price, the usual price, the discount, when it was checked, and an honest verdict on whether it is really a deal.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>Total you could save</dt><dd id="stat-saved">–</dd></div>
+      <div><dt>True lows</dt><dd id="stat-lows">–</dd></div>
+      <div><dt>Prices checked</dt><dd id="stat-checked">–</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <div id="detail" hidden></div>
+
+  <div id="list-view">
+    <section class="controls" aria-label="Search and filters">
+      <input id="search" type="search" placeholder="Search a product, brand or store…" aria-label="Search deals">
+      <label>Category
+        <select id="filter-category">
+          <option value="All">All categories</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="filter-store">
+          <option value="All">All stores</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="filter-discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="score">Best deal score</option>
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Biggest $ saved</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+      <button id="clear-filters" type="button">Clear</button>
+    </section>
+
+    <p id="count-line" class="count-line" aria-live="polite"></p>
+    <div id="top-five"></div>
+    <section id="grid" class="grid" aria-label="Deals"></section>
+
+    <section class="method">
+      <h2>How a deal gets on this page</h2>
+      <ol>
+        <li><strong>Found, not invented.</strong> Each product, store and price was read from a deals source that names the store, on 28 Nov 2026, while the Black Friday sales were live.</li>
+        <li><strong>Two prices, always.</strong> The sale price and the usual price come from the same source, so the discount is arithmetic, not marketing.</li>
+        <li><strong>A verdict with evidence.</strong> TRUE LOW means the lowest price of the season the sources could show. STRONG means a deep, genuine cut. ROUTINE means a small or familiar cut — we say so instead of hyping it.</li>
+        <li><strong>Links go to the store.</strong> “Shop at” opens the store itself; “Source” opens the article where the price was read.</li>
+      </ol>
+      <p class="method-note">Prices move fast in sale season — a deal can sell out or change after the check time shown on its card. Check the price at the store before you buy.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p>Black Friday, Checked — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart or Target. Prices checked 28 Nov 2026, 05:40 UTC. Sales run through Cyber Monday, 30 Nov 2026.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
